@@ -5,41 +5,69 @@
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
 <html>
-	<head>
-		<title>Guild Bruce</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<meta name="description" content="" />
-		<meta name="keywords" content="" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-	</head>
-	<body class="is-preload">
 
-		<!-- Wrapper -->
-			<div id="wrapper">
+<head>
+	<title>Guild Bruce</title>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+	<meta name="description" content="" />
+	<meta name="keywords" content="" />
+	<link rel="stylesheet" href="assets/css/main.css" />
+</head>
 
-				<!-- Intro -->
-					<section class="intro">
-						<header>
-							<h1>Guild Bruce</h1>
-							<p>Hi, I'm Bruce!</p>
-							<p>I like people, climbing, music, travel, and most combinations thereof. </p>
-							<p>I currently work as a research software engineer at the University of Warwick. </p>
-						</header>
-						<div class="content">
-							<span class="image fill" data-position="center"><img src="images/pic01.jpg" alt="" /></span>
-						</div>
-					</section>
+<body class="is-preload">
 
+	<!-- Wrapper -->
+	<div id="wrapper">
+
+		<!-- Intro -->
+		<section class="intro">
+
+			<nav id="site-nav">
+				<a href="#" class="brand">Guild Bruce</a>
+				<ul>
+					<li><a href="#">Home</a></li>
+					<li><a href="#">About</a></li>
+					<li><a href="#">Contact</a></li>
+				</ul>
+				<button class="hamburger" aria-label="Toggle menu">
+					<span></span><span></span><span></span>
+				</button>
+			</nav>
+
+			<header>
+				<h1>Guild Bruce</h1>
+				<p>Hi, I'm Bruce!</p>
+				<p>I'm currently studying for a Master's degree in Cybersecurity at Saarland University, while also
+					working as a research assistant in <a href="https://wouterlueks.nl/">Wouter Lueks'</a> group at the
+					<a href="https://cispa.de/en">CISPA Helmholtz Center for Information Security.</a>
+				<p>I am interested in applying cryptography to solve interesting problems.</p>
+
+				<p>In my free time, I like climbing, music, travelling, spending time with people, and all combinations
+					thereof. </p>
+			</header>
+			<div class="content">
+				<span class="image fill" data-position="center"><img src="images/pic01.jpg" alt="" /></span>
 			</div>
+		</section>
 
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<!-- <script src="assets/js/jquery.scrolly.min.js"></script> -->
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+	</div>
 
-	</body>
+	<!-- Scripts -->
+	<script src="assets/js/jquery.min.js"></script>
+	<!-- <script src="assets/js/jquery.scrolly.min.js"></script> -->
+	<script src="assets/js/browser.min.js"></script>
+	<script src="assets/js/breakpoints.min.js"></script>
+	<script src="assets/js/util.js"></script>
+	<script src="assets/js/main.js"></script>
+
+	<!-- Added by me via Claude for the navbar -->
+	<script>
+		document.querySelector('.hamburger').addEventListener('click', function () {
+			document.querySelector('#site-nav ul').classList.toggle('open');
+		});
+	</script>
+
+</body>
+
 </html>

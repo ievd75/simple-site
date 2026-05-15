@@ -3886,3 +3886,106 @@ input, select, textarea {
     padding-bottom: 0 !important;
     margin-bottom: 0 !important;
 }
+
+/* Added by me via Claude to add a nav bar etc. */
+/* Nav Bar */
+#site-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9999;
+  background: #ffffff;
+  border-bottom: 1px solid rgba(144, 144, 144, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2.5rem;
+  height: 56px;
+}
+
+#site-nav .brand {
+  font-family: "Source Sans Pro", Helvetica, sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #1e1d19;
+  border-bottom: none;
+  text-decoration: none;
+}
+
+#site-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+#site-nav ul li a {
+  font-family: "Raleway", Helvetica, sans-serif;
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.175em;
+  text-transform: uppercase;
+  color: #000000;
+  border-bottom: dotted 1px transparent;
+  transition: color 0.25s ease, border-bottom-color 0.25s ease;
+}
+
+#site-nav ul li a:hover {
+  color: #2ee4bb;
+  border-bottom-color: #2ee4bb;
+}
+
+/* Push page content down so it's not hidden under the fixed nav */
+#wrapper {
+  padding-top: 56px;
+}
+
+/* Hamburger (hidden on desktop) */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.hamburger span {
+  display: block;
+  width: 22px;
+  height: 1.5px;
+  background: #000000;
+  transition: all 0.25s ease;
+}
+
+/* Mobile */
+@media screen and (max-width: 736px) {
+  .hamburger { display: flex; }
+
+  #site-nav ul {
+    display: none;
+    flex-direction: column;
+    gap: 0;
+    position: absolute;
+    top: 56px;
+    left: 0;
+    width: 100%;
+    background: #ffffff;
+    border-bottom: 1px solid rgba(144, 144, 144, 0.2);
+    padding: 1rem 0;
+  }
+
+  #site-nav ul.open { display: flex; }
+
+  #site-nav ul li a {
+    display: block;
+    padding: 0.75rem 2rem;
+    font-size: 0.7rem;
+  }
+}
+/* End of Claude block */
